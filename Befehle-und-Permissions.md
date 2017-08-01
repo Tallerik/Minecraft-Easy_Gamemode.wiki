@@ -2,5 +2,5 @@
 
 
 Befehl       Beschreibung                  Permissions
-/c           Kreativ modus                  __EasyGM.c
-/s           Survival modus                 __EasyGM.s
+/c           Kreativ modus                  _EasyGM.c_
+/s           Survival modus                 _EasyGM.s_
