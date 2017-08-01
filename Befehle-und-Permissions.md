@@ -1,12 +1,12 @@
 # Befehle und Permissions                 
 
 
-Befehl       Beschreibung                    
-/c           Kreativ modus                   
-/s           Survival modus
+Befehl		Beschreibung                    
+/c		Kreativ modus                   
+/s		Survival modus
 
-### Permissions
+### Permissions               
 
-EasyGM.c     Kreativ
-EasyGM.s     Survival
-EasyGM.cmd   Beide befehle
+EasyGM.c	Kreativ                   
+EasyGM.s	Survival                
+EasyGM.cmd	Beide befehle              
