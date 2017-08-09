@@ -9,4 +9,4 @@
 | /h            | Hardcore modus | EasyGM.h   |
 | /sp           | Spectator modus| EasyGM.sp  |
           
-EasyGM.cmd	Permission für beide befehle              
+EasyGM.cmd	Permission für alle befehle              
