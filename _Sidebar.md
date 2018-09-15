@@ -1,0 +1,1 @@
+If you have an issue you can show me [here](https://github.com/Tallerik/Minecraft-Easy_Gamemode/issues)
